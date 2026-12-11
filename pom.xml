@@ -11,7 +11,7 @@
 
 	<groupId>org.janelia.saalfeldlab</groupId>
 	<artifactId>n5-factory</artifactId>
-	<version>0.1.0-alpha-SNAPSHOT</version>
+	<version>0.1.0-alpha</version>
 
 	<name>N5-Factory</name>
 	<description>Create N5Reader/Writer for all backends and formats</description>
@@ -81,7 +81,7 @@
 	<scm>
 		<connection>scm:git:git://github.com/saalfeldlab/n5-factory</connection>
 		<developerConnection>scm:git:git@github.com:saalfeldlab/n5-factory</developerConnection>
-		<tag>HEAD</tag>
+		<tag>n5-factory-0.1.0-alpha</tag>
 		<url>https://github.com/saalfeldlab/n5-factory</url>
 	</scm>
 	<issueManagement>
